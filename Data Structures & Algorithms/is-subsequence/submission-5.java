@@ -1,0 +1,19 @@
+class Solution {
+    public boolean isSubsequence(String s, String t) {
+        
+        char[] array = t.toCharArray();
+        char[] cList = new char[s.length()];
+
+        int i = 0;
+        for(char c: array){
+            if(i >= s.length()) break;
+            if(s.charAt(i) == c){
+                cList[i] = c;
+                i++;
+            }
+
+        }
+        String value = new String(cList);
+        return (value.equals(s));
+    }
+}
